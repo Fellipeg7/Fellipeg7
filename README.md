@@ -32,7 +32,7 @@ Estudante do 3º período de **Engenharia da Computação** na Universidade Vila
 | **Estudos** *(em uso)* | App desktop que sincroniza o portal acadêmico da UVV e gera resumos, simulados e flashcards com IA, citando arquivo e página | Electron, React, TypeScript, Playwright, Prisma, SQLite |
 | [**Robô Sumô EXÓDIA**](https://github.com/Fellipeg7/robo-sumo-exodia) | 🥇 1º lugar no Sumô Tech Fight 2026 (59 equipes) e 🥈 2º lugar na Inova Week (71 equipes) | Arduino, C++, sensores QRE e HC-SR04 |
 | [**DashBoard-Casa**](https://github.com/Fellipeg7/DashBoard-Casa) | API REST de contas domésticas com autenticação e CRUD | Node.js, Express, JavaScript |
-| [**Hermes**](https://github.com/Fellipeg7/hermes-home-automation) *(em desenvolvimento)* | Agente de IA para automação residencial | Python, LLMs |
+| **Hermes** *(em desenvolvimento)* | Agente de IA para automação residencial | Python, LLMs |
 
 ---
 
